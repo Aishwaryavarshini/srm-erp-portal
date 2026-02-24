@@ -1,0 +1,14 @@
+{
+  "studentStats": [
+    { "month": "Jan", "percentage": 85 },
+    { "month": "Feb", "percentage": 88 },
+    { "month": "Mar", "percentage": 92 },
+    { "month": "Apr", "percentage": 90 }
+  ],
+  "departmentStats": [
+    { "dept": "CS", "average": 88 },
+    { "dept": "Physics", "average": 82 },
+    { "dept": "Math", "average": 85 },
+    { "dept": "Bio", "average": 79 }
+  ]
+}

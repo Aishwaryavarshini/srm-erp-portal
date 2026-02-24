@@ -1,0 +1,22 @@
+[
+  {
+    "id": "STAFF101",
+    "name": "Mr.R.Bharanidharan",
+    "department": "EEE",
+    "designation": "Associate Professor",
+    "email": "bharanidharan.r@trp.srmtrichy.edu.in",
+    "experience": "15 Years",
+    "performance": 94,
+    "avatar": "https://picsum.photos/seed/robert/200"
+  },
+  {
+    "id": "STAFF102",
+    "name": "Mr.R.Bharanidharan",
+    "department": "Administration",
+    "designation": "Registrar",
+    "email": "jbharanidharan.r@trp.srmtrichy.edu.in",
+    "experience": "8 Years",
+    "performance": 88,
+    "avatar": "https://picsum.photos/seed/jane/200"
+  }
+]

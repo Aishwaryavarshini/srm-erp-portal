@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-royal-blue: #002366;
+  --color-deep-purple: #4B0082;
+  --color-primary-gradient: linear-gradient(135deg, #002366 0%, #4B0082 100%);
+  --color-bg-soft: #F0F4FF;
+
+  @keyframes marquee {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-[#F0F4FF] text-slate-900;
+  }
+  .bg-primary-gradient {
+    background: var(--color-primary-gradient);
+  }
+  .text-glass {
+    @apply text-white/90;
+  }
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+  .animate-marquee {
+    animation: marquee 20s linear infinite;
+  }
+  .soft-shadow {
+    box-shadow: 0 10px 30px -10px rgba(0, 35, 102, 0.1);
+  }
+}
+

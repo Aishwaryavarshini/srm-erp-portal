@@ -1,0 +1,22 @@
+[
+  {
+    "id": "2023001",
+    "name": "Alex Johnson",
+    "course": "B.Tech Computer Science",
+    "semester": "4th",
+    "email": "alex.j@university.edu",
+    "gpa": "3.8",
+    "attendance": "92%",
+    "avatar": "https://picsum.photos/seed/alex/200"
+  },
+  {
+    "id": "2023002",
+    "name": "Sarah Miller",
+    "course": "B.Sc Physics",
+    "semester": "2nd",
+    "email": "sarah.m@university.edu",
+    "gpa": "3.9",
+    "attendance": "95%",
+    "avatar": "https://picsum.photos/seed/sarah/200"
+  }
+]

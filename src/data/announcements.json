@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "End Semester Exams",
+    "date": "2026-03-15",
+    "content": "The end semester examinations will commence from March 15th. Please download your hall tickets.",
+    "category": "Academic"
+  },
+  {
+    "id": 2,
+    "title": "Cultural Fest 2026",
+    "date": "2026-04-05",
+    "content": "Registrations for the annual cultural fest are now open. Contact the student council for details.",
+    "category": "Event"
+  },
+  {
+    "id": 3,
+    "title": "Holiday Notice",
+    "date": "2026-03-01",
+    "content": "The university will remain closed on March 1st on account of the regional festival.",
+    "category": "General"
+  }
+]
